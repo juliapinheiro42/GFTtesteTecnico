@@ -1,0 +1,14 @@
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\obj\Debug\net8.0\AnimalDino.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\obj\Debug\net8.0\AnimalDino.AssemblyInfoInputs.cache
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\obj\Debug\net8.0\AnimalDino.AssemblyInfo.cs
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\obj\Debug\net8.0\AnimalDino.csproj.CoreCompileInputs.cache
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\bin\Debug\net8.0\AnimalDino.exe
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\bin\Debug\net8.0\AnimalDino.deps.json
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\bin\Debug\net8.0\AnimalDino.runtimeconfig.json
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\bin\Debug\net8.0\AnimalDino.dll
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\bin\Debug\net8.0\AnimalDino.pdb
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\obj\Debug\net8.0\AnimalDino.dll
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\obj\Debug\net8.0\refint\AnimalDino.dll
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\obj\Debug\net8.0\AnimalDino.pdb
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\obj\Debug\net8.0\AnimalDino.genruntimeconfig.cache
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto2\AnimalDino\obj\Debug\net8.0\ref\AnimalDino.dll

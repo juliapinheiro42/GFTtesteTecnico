@@ -1,0 +1,14 @@
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\bin\Debug\net8.0\IngressoCinema.exe
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\bin\Debug\net8.0\IngressoCinema.deps.json
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\bin\Debug\net8.0\IngressoCinema.runtimeconfig.json
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\bin\Debug\net8.0\IngressoCinema.dll
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\bin\Debug\net8.0\IngressoCinema.pdb
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\obj\Debug\net8.0\IngressoCinema.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\obj\Debug\net8.0\IngressoCinema.AssemblyInfoInputs.cache
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\obj\Debug\net8.0\IngressoCinema.AssemblyInfo.cs
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\obj\Debug\net8.0\IngressoCinema.csproj.CoreCompileInputs.cache
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\obj\Debug\net8.0\IngressoCinema.dll
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\obj\Debug\net8.0\refint\IngressoCinema.dll
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\obj\Debug\net8.0\IngressoCinema.pdb
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\obj\Debug\net8.0\IngressoCinema.genruntimeconfig.cache
+C:\Users\julia\Desktop\ADA\pastaprojc#\Projeto1\IngressoCinema\obj\Debug\net8.0\ref\IngressoCinema.dll
